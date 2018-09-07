@@ -17,3 +17,7 @@ function movements
        
       when 'A' pressed increase shipspeed
       when 'D' pressed decrease and minus shipspeed
+
+     laser  (
+         when 'W' pressed, draw laser at shipXpos, laserYpos = laserYpos + laserspeed
+
